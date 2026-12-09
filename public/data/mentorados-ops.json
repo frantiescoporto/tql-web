@@ -120382,5 +120382,2156 @@
     "qtd": 1,
     "res_op": 22,
     "res_op_pct": 110
+  },
+  {
+    "abertura": "03/11/2026 00:00:00",
+    "fechamento": "03/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -82,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "03/11/2026 09:30:23",
+    "fechamento": "03/11/2026 09:45:58",
+    "ativo": "WIN_22",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -37,
+    "res_op_pct": -185
+  },
+  {
+    "abertura": "03/11/2026 11:05:02",
+    "fechamento": "03/11/2026 11:33:57",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -15.8,
+    "res_op_pct": -1580
+  },
+  {
+    "abertura": "03/11/2026 11:17:42",
+    "fechamento": "03/11/2026 11:23:23",
+    "ativo": "WIN_17",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 105,
+    "res_op_pct": 525
+  },
+  {
+    "abertura": "03/11/2026 11:19:48",
+    "fechamento": "03/11/2026 11:29:01",
+    "ativo": "WIN_22",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -37,
+    "res_op_pct": -185
+  },
+  {
+    "abertura": "03/11/2026 11:35:01",
+    "fechamento": "03/11/2026 12:18:43",
+    "ativo": "BIT_55",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -18.6,
+    "res_op_pct": -1860
+  },
+  {
+    "abertura": "03/11/2026 11:44:10",
+    "fechamento": "03/11/2026 12:07:01",
+    "ativo": "WIN_17",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -164,
+    "res_op_pct": -820
+  },
+  {
+    "abertura": "03/11/2026 11:44:10",
+    "fechamento": "03/11/2026 11:46:09",
+    "ativo": "WIN_22",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -35,
+    "res_op_pct": -175
+  },
+  {
+    "abertura": "03/11/2026 11:49:16",
+    "fechamento": "03/11/2026 11:54:34",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 3.8,
+    "res_op_pct": 380
+  },
+  {
+    "abertura": "03/11/2026 12:00:02",
+    "fechamento": "03/11/2026 12:44:14",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "03/11/2026 12:48:00",
+    "fechamento": "03/11/2026 13:01:39",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 5,
+    "res_op_pct": 0.5
+  },
+  {
+    "abertura": "03/11/2026 13:04:46",
+    "fechamento": "03/11/2026 13:07:07",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "03/11/2026 16:19:57",
+    "fechamento": "03/11/2026 16:46:19",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -30,
+    "res_op_pct": -3
+  },
+  {
+    "abertura": "04/11/2026 10:00:32",
+    "fechamento": "04/11/2026 10:16:14",
+    "ativo": "WIN_06",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "04/11/2026 10:13:12",
+    "fechamento": "04/11/2026 10:15:09",
+    "ativo": "WIN_22",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -53,
+    "res_op_pct": -265
+  },
+  {
+    "abertura": "04/11/2026 11:02:21",
+    "fechamento": "04/11/2026 11:31:25",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 27.6,
+    "res_op_pct": 2760
+  },
+  {
+    "abertura": "04/11/2026 13:38:14",
+    "fechamento": "04/11/2026 14:31:22",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -210,
+    "res_op_pct": -1050
+  },
+  {
+    "abertura": "05/11/2026 10:30:33",
+    "fechamento": "05/11/2026 10:35:00",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -66,
+    "res_op_pct": -330
+  },
+  {
+    "abertura": "05/11/2026 11:00:44",
+    "fechamento": "05/11/2026 11:36:56",
+    "ativo": "WIN_38",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -131,
+    "res_op_pct": -655
+  },
+  {
+    "abertura": "05/11/2026 11:24:53",
+    "fechamento": "05/11/2026 11:29:21",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -57,
+    "res_op_pct": -285
+  },
+  {
+    "abertura": "05/11/2026 12:15:09",
+    "fechamento": "05/11/2026 14:02:03",
+    "ativo": "WIN_38",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 221,
+    "res_op_pct": 1105
+  },
+  {
+    "abertura": "05/11/2026 13:17:41",
+    "fechamento": "05/11/2026 13:33:12",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -3,
+    "res_op_pct": -300
+  },
+  {
+    "abertura": "05/11/2026 13:30:26",
+    "fechamento": "05/11/2026 13:37:11",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -1,
+    "res_op_pct": -5
+  },
+  {
+    "abertura": "05/11/2026 14:01:23",
+    "fechamento": "05/11/2026 15:10:00",
+    "ativo": "WIN_06",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -83,
+    "res_op_pct": -415
+  },
+  {
+    "abertura": "05/11/2026 14:49:12",
+    "fechamento": "05/11/2026 15:06:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 8,
+    "res_op_pct": 40
+  },
+  {
+    "abertura": "05/11/2026 16:15:35",
+    "fechamento": "05/11/2026 16:25:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 4
+  },
+  {
+    "abertura": "05/11/2026 17:04:09",
+    "fechamento": "05/11/2026 17:15:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -65,
+    "res_op_pct": -6.5
+  },
+  {
+    "abertura": "06/11/2026 09:48:14",
+    "fechamento": "06/11/2026 09:54:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 63,
+    "res_op_pct": 315
+  },
+  {
+    "abertura": "06/11/2026 09:48:14",
+    "fechamento": "06/11/2026 09:52:43",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 64,
+    "res_op_pct": 320
+  },
+  {
+    "abertura": "06/11/2026 10:35:00",
+    "fechamento": "06/11/2026 10:36:54",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "06/11/2026 10:45:00",
+    "fechamento": "06/11/2026 10:49:37",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "06/11/2026 11:02:07",
+    "fechamento": "06/11/2026 11:15:12",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 3.4,
+    "res_op_pct": 340
+  },
+  {
+    "abertura": "06/11/2026 11:33:39",
+    "fechamento": "06/11/2026 12:50:10",
+    "ativo": "WIN_38",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 235,
+    "res_op_pct": 1175
+  },
+  {
+    "abertura": "06/11/2026 11:45:17",
+    "fechamento": "06/11/2026 17:12:00",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 69,
+    "res_op_pct": 345
+  },
+  {
+    "abertura": "06/11/2026 12:32:06",
+    "fechamento": "06/11/2026 13:03:40",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 10,
+    "res_op_pct": 1
+  },
+  {
+    "abertura": "06/11/2026 13:12:27",
+    "fechamento": "06/11/2026 13:19:36",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -6,
+    "res_op_pct": -30
+  },
+  {
+    "abertura": "06/11/2026 14:18:54",
+    "fechamento": "06/11/2026 14:24:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 34,
+    "res_op_pct": 170
+  },
+  {
+    "abertura": "06/11/2026 14:36:36",
+    "fechamento": "06/11/2026 14:48:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 7,
+    "res_op_pct": 35
+  },
+  {
+    "abertura": "06/11/2026 16:20:00",
+    "fechamento": "06/11/2026 16:25:01",
+    "ativo": "WIN_16",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 11,
+    "res_op_pct": 55
+  },
+  {
+    "abertura": "09/11/2026 00:00:00",
+    "fechamento": "09/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": 135,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "09/11/2026 10:19:48",
+    "fechamento": "09/11/2026 11:30:26",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -135,
+    "res_op_pct": -675
+  },
+  {
+    "abertura": "09/11/2026 13:01:38",
+    "fechamento": "09/11/2026 13:37:54",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 60,
+    "res_op_pct": 300
+  },
+  {
+    "abertura": "09/11/2026 14:04:56",
+    "fechamento": "09/11/2026 14:51:00",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -9.4,
+    "res_op_pct": -940
+  },
+  {
+    "abertura": "09/11/2026 14:05:04",
+    "fechamento": "09/11/2026 14:16:16",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "09/11/2026 14:12:31",
+    "fechamento": "09/11/2026 14:37:32",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -47,
+    "res_op_pct": -235
+  },
+  {
+    "abertura": "09/11/2026 14:35:53",
+    "fechamento": "09/11/2026 14:36:02",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "09/11/2026 14:50:44",
+    "fechamento": "09/11/2026 14:50:44",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -1,
+    "res_op_pct": -5
+  },
+  {
+    "abertura": "09/11/2026 15:51:15",
+    "fechamento": "09/11/2026 15:54:59",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 30,
+    "res_op_pct": 3
+  },
+  {
+    "abertura": "09/11/2026 16:12:49",
+    "fechamento": "09/11/2026 16:26:12",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 25,
+    "res_op_pct": 2.5
+  },
+  {
+    "abertura": "09/11/2026 16:25:00",
+    "fechamento": "09/11/2026 16:38:35",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -100,
+    "res_op_pct": -10
+  },
+  {
+    "abertura": "10/11/2026 00:00:00",
+    "fechamento": "10/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -32,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "10/11/2026 10:09:41",
+    "fechamento": "10/11/2026 10:30:22",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -109,
+    "res_op_pct": -545
+  },
+  {
+    "abertura": "10/11/2026 11:34:17",
+    "fechamento": "10/11/2026 11:39:50",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -31.6,
+    "res_op_pct": -3160
+  },
+  {
+    "abertura": "10/11/2026 11:35:19",
+    "fechamento": "10/11/2026 12:31:38",
+    "ativo": "BIT_55",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -0.2,
+    "res_op_pct": -20
+  },
+  {
+    "abertura": "10/11/2026 11:55:00",
+    "fechamento": "10/11/2026 13:01:23",
+    "ativo": "WIN_16",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "10/11/2026 12:35:05",
+    "fechamento": "10/11/2026 13:19:49",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "10/11/2026 12:49:20",
+    "fechamento": "10/11/2026 17:12:00",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 84,
+    "res_op_pct": 420
+  },
+  {
+    "abertura": "10/11/2026 15:48:40",
+    "fechamento": "10/11/2026 15:48:42",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 6,
+    "res_op_pct": 30
+  },
+  {
+    "abertura": "11/11/2026 09:59:56",
+    "fechamento": "11/11/2026 10:30:07",
+    "ativo": "WIN_07",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 31,
+    "res_op_pct": 155
+  },
+  {
+    "abertura": "11/11/2026 10:19:59",
+    "fechamento": "11/11/2026 11:02:44",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "11/11/2026 12:29:52",
+    "fechamento": "11/11/2026 12:35:14",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -29.8,
+    "res_op_pct": -2980
+  },
+  {
+    "abertura": "11/11/2026 12:35:01",
+    "fechamento": "11/11/2026 17:35:04",
+    "ativo": "BIT_55",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 22.4,
+    "res_op_pct": 2240
+  },
+  {
+    "abertura": "11/11/2026 12:46:39",
+    "fechamento": "11/11/2026 13:03:40",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -11,
+    "res_op_pct": -55
+  },
+  {
+    "abertura": "12/11/2026 00:00:00",
+    "fechamento": "12/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -1,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "12/11/2026 09:12:00",
+    "fechamento": "12/11/2026 10:18:00",
+    "ativo": "WIN_83",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 72,
+    "res_op_pct": 360
+  },
+  {
+    "abertura": "12/11/2026 12:51:35",
+    "fechamento": "12/11/2026 12:55:41",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 3.6,
+    "res_op_pct": 360
+  },
+  {
+    "abertura": "12/11/2026 13:39:46",
+    "fechamento": "12/11/2026 13:42:01",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "12/11/2026 14:03:06",
+    "fechamento": "12/11/2026 17:30:00",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 116,
+    "res_op_pct": 580
+  },
+  {
+    "abertura": "12/11/2026 14:13:32",
+    "fechamento": "12/11/2026 14:18:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 6,
+    "res_op_pct": 30
+  },
+  {
+    "abertura": "12/11/2026 16:22:02",
+    "fechamento": "12/11/2026 16:51:17",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "13/11/2026 09:02:09",
+    "fechamento": "13/11/2026 09:04:42",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -51,
+    "res_op_pct": -255
+  },
+  {
+    "abertura": "13/11/2026 09:35:08",
+    "fechamento": "13/11/2026 09:36:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "13/11/2026 09:35:08",
+    "fechamento": "13/11/2026 09:36:00",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "13/11/2026 09:47:56",
+    "fechamento": "13/11/2026 10:30:07",
+    "ativo": "WIN_38",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 133,
+    "res_op_pct": 665
+  },
+  {
+    "abertura": "13/11/2026 10:39:05",
+    "fechamento": "13/11/2026 10:48:15",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -97,
+    "res_op_pct": -485
+  },
+  {
+    "abertura": "13/11/2026 11:32:09",
+    "fechamento": "13/11/2026 11:50:39",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 40.6,
+    "res_op_pct": 4060
+  },
+  {
+    "abertura": "13/11/2026 13:22:15",
+    "fechamento": "13/11/2026 14:05:06",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -9,
+    "res_op_pct": -45
+  },
+  {
+    "abertura": "13/11/2026 14:16:54",
+    "fechamento": "13/11/2026 14:18:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 7,
+    "res_op_pct": 35
+  },
+  {
+    "abertura": "13/11/2026 16:10:00",
+    "fechamento": "13/11/2026 17:15:00",
+    "ativo": "WIN_16",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -63,
+    "res_op_pct": -315
+  },
+  {
+    "abertura": "16/11/2026 00:00:00",
+    "fechamento": "16/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -1,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "16/11/2026 10:17:31",
+    "fechamento": "16/11/2026 10:22:15",
+    "ativo": "WIN_07",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -81,
+    "res_op_pct": -405
+  },
+  {
+    "abertura": "16/11/2026 10:42:09",
+    "fechamento": "16/11/2026 15:00:00",
+    "ativo": "WIN_83",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 336,
+    "res_op_pct": 1680
+  },
+  {
+    "abertura": "16/11/2026 11:30:09",
+    "fechamento": "16/11/2026 11:35:08",
+    "ativo": "WIN_17",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 117,
+    "res_op_pct": 585
+  },
+  {
+    "abertura": "16/11/2026 12:07:02",
+    "fechamento": "16/11/2026 12:41:58",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -11.2,
+    "res_op_pct": -1120
+  },
+  {
+    "abertura": "16/11/2026 12:24:56",
+    "fechamento": "16/11/2026 12:52:25",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 250,
+    "res_op_pct": 25
+  },
+  {
+    "abertura": "16/11/2026 13:03:22",
+    "fechamento": "16/11/2026 13:12:56",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -4,
+    "res_op_pct": -20
+  },
+  {
+    "abertura": "16/11/2026 15:52:41",
+    "fechamento": "16/11/2026 16:05:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "16/11/2026 16:10:00",
+    "fechamento": "16/11/2026 16:51:29",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "16/11/2026 16:38:20",
+    "fechamento": "16/11/2026 17:01:25",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "17/11/2026 09:30:00",
+    "fechamento": "17/11/2026 09:51:00",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 21,
+    "res_op_pct": 105
+  },
+  {
+    "abertura": "17/11/2026 10:20:00",
+    "fechamento": "17/11/2026 10:25:21",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "17/11/2026 11:45:00",
+    "fechamento": "17/11/2026 13:50:20",
+    "ativo": "WIN_38",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -145,
+    "res_op_pct": -725
+  },
+  {
+    "abertura": "17/11/2026 12:01:00",
+    "fechamento": "17/11/2026 12:21:06",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -1.8,
+    "res_op_pct": -180
+  },
+  {
+    "abertura": "17/11/2026 12:01:38",
+    "fechamento": "17/11/2026 13:20:51",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 4
+  },
+  {
+    "abertura": "17/11/2026 12:26:30",
+    "fechamento": "17/11/2026 12:36:29",
+    "ativo": "BIT_55",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -21.6,
+    "res_op_pct": -2160
+  },
+  {
+    "abertura": "17/11/2026 12:42:01",
+    "fechamento": "17/11/2026 12:50:28",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "17/11/2026 13:24:14",
+    "fechamento": "17/11/2026 13:45:49",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -15,
+    "res_op_pct": -1.5
+  },
+  {
+    "abertura": "17/11/2026 14:01:34",
+    "fechamento": "17/11/2026 14:20:49",
+    "ativo": "WIN_38",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -96,
+    "res_op_pct": -480
+  },
+  {
+    "abertura": "17/11/2026 16:03:55",
+    "fechamento": "17/11/2026 16:15:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 30,
+    "res_op_pct": 3
+  },
+  {
+    "abertura": "17/11/2026 16:26:06",
+    "fechamento": "17/11/2026 17:15:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -10,
+    "res_op_pct": -1
+  },
+  {
+    "abertura": "18/11/2026 10:04:54",
+    "fechamento": "18/11/2026 10:07:47",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 30,
+    "res_op_pct": 150
+  },
+  {
+    "abertura": "18/11/2026 10:04:54",
+    "fechamento": "18/11/2026 10:07:47",
+    "ativo": "WIN_36",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 30,
+    "res_op_pct": 150
+  },
+  {
+    "abertura": "18/11/2026 10:07:20",
+    "fechamento": "18/11/2026 10:29:25",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 1,
+    "res_op_pct": 100
+  },
+  {
+    "abertura": "18/11/2026 10:14:49",
+    "fechamento": "18/11/2026 11:36:07",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 42.2,
+    "res_op_pct": 4220
+  },
+  {
+    "abertura": "18/11/2026 10:50:07",
+    "fechamento": "18/11/2026 11:40:00",
+    "ativo": "WIN_02",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "18/11/2026 11:35:00",
+    "fechamento": "18/11/2026 14:09:47",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -501,
+    "res_op_pct": -2505
+  },
+  {
+    "abertura": "18/11/2026 11:35:07",
+    "fechamento": "18/11/2026 11:51:36",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -1,
+    "res_op_pct": -5
+  },
+  {
+    "abertura": "18/11/2026 12:04:11",
+    "fechamento": "18/11/2026 12:06:00",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "18/11/2026 12:12:03",
+    "fechamento": "18/11/2026 12:41:00",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 260,
+    "res_op_pct": 26
+  },
+  {
+    "abertura": "18/11/2026 14:20:42",
+    "fechamento": "18/11/2026 14:24:18",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "18/11/2026 14:31:33",
+    "fechamento": "18/11/2026 14:42:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 27,
+    "res_op_pct": 135
+  },
+  {
+    "abertura": "18/11/2026 14:51:36",
+    "fechamento": "18/11/2026 15:30:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -31,
+    "res_op_pct": -155
+  },
+  {
+    "abertura": "19/11/2026 00:00:00",
+    "fechamento": "19/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -69,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "19/11/2026 09:10:00",
+    "fechamento": "19/11/2026 09:28:09",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "19/11/2026 09:55:00",
+    "fechamento": "19/11/2026 10:06:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 7,
+    "res_op_pct": 35
+  },
+  {
+    "abertura": "19/11/2026 09:55:00",
+    "fechamento": "19/11/2026 10:06:00",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 7,
+    "res_op_pct": 35
+  },
+  {
+    "abertura": "19/11/2026 10:25:57",
+    "fechamento": "19/11/2026 11:41:37",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 35.6,
+    "res_op_pct": 3560
+  },
+  {
+    "abertura": "19/11/2026 10:30:00",
+    "fechamento": "19/11/2026 10:33:15",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "19/11/2026 10:40:00",
+    "fechamento": "19/11/2026 10:45:00",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 32,
+    "res_op_pct": 160
+  },
+  {
+    "abertura": "19/11/2026 12:03:43",
+    "fechamento": "19/11/2026 12:05:03",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -390,
+    "res_op_pct": -39
+  },
+  {
+    "abertura": "19/11/2026 12:05:02",
+    "fechamento": "19/11/2026 17:35:00",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 66.4,
+    "res_op_pct": 6640
+  },
+  {
+    "abertura": "19/11/2026 12:24:02",
+    "fechamento": "19/11/2026 12:30:46",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -15,
+    "res_op_pct": -1.5
+  },
+  {
+    "abertura": "19/11/2026 12:36:01",
+    "fechamento": "19/11/2026 13:36:37",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -195,
+    "res_op_pct": -19.5
+  },
+  {
+    "abertura": "19/11/2026 13:48:57",
+    "fechamento": "19/11/2026 17:12:00",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 159,
+    "res_op_pct": 795
+  },
+  {
+    "abertura": "19/11/2026 13:52:59",
+    "fechamento": "19/11/2026 14:00:38",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "19/11/2026 14:38:28",
+    "fechamento": "19/11/2026 14:42:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 1,
+    "res_op_pct": 5
+  },
+  {
+    "abertura": "19/11/2026 15:06:54",
+    "fechamento": "19/11/2026 15:32:13",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -12,
+    "res_op_pct": -60
+  },
+  {
+    "abertura": "23/11/2026 00:00:00",
+    "fechamento": "23/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -12,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "23/11/2026 10:35:03",
+    "fechamento": "23/11/2026 10:55:53",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -13.4,
+    "res_op_pct": -1340
+  },
+  {
+    "abertura": "23/11/2026 11:10:00",
+    "fechamento": "23/11/2026 11:15:00",
+    "ativo": "WDO_05",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 65,
+    "res_op_pct": 6.5
+  },
+  {
+    "abertura": "23/11/2026 12:06:12",
+    "fechamento": "23/11/2026 12:59:51",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 8.6,
+    "res_op_pct": 860
+  },
+  {
+    "abertura": "23/11/2026 12:08:06",
+    "fechamento": "23/11/2026 12:18:20",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -30,
+    "res_op_pct": -3
+  },
+  {
+    "abertura": "23/11/2026 12:32:32",
+    "fechamento": "23/11/2026 14:55:18",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 385,
+    "res_op_pct": 38.5
+  },
+  {
+    "abertura": "23/11/2026 12:35:06",
+    "fechamento": "23/11/2026 12:54:46",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -41,
+    "res_op_pct": -205
+  },
+  {
+    "abertura": "23/11/2026 13:01:02",
+    "fechamento": "23/11/2026 13:06:17",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "24/11/2026 09:10:00",
+    "fechamento": "24/11/2026 09:15:00",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 105,
+    "res_op_pct": 10.5
+  },
+  {
+    "abertura": "24/11/2026 09:20:00",
+    "fechamento": "24/11/2026 09:37:33",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -245,
+    "res_op_pct": -24.5
+  },
+  {
+    "abertura": "24/11/2026 09:43:25",
+    "fechamento": "24/11/2026 10:01:06",
+    "ativo": "WIN_07",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 1,
+    "res_op_pct": 5
+  },
+  {
+    "abertura": "24/11/2026 10:48:07",
+    "fechamento": "24/11/2026 11:04:00",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "24/11/2026 11:02:04",
+    "fechamento": "24/11/2026 11:31:28",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -1.6,
+    "res_op_pct": -160
+  },
+  {
+    "abertura": "24/11/2026 13:24:25",
+    "fechamento": "24/11/2026 17:12:08",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 161,
+    "res_op_pct": 805
+  },
+  {
+    "abertura": "24/11/2026 14:14:35",
+    "fechamento": "24/11/2026 14:15:03",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 11,
+    "res_op_pct": 55
+  },
+  {
+    "abertura": "24/11/2026 15:45:11",
+    "fechamento": "24/11/2026 16:13:02",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "24/11/2026 16:31:44",
+    "fechamento": "24/11/2026 16:47:10",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "24/11/2026 16:45:00",
+    "fechamento": "24/11/2026 16:50:00",
+    "ativo": "WDO_05",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -70,
+    "res_op_pct": -7
+  },
+  {
+    "abertura": "25/11/2026 10:00:07",
+    "fechamento": "25/11/2026 10:01:01",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 34,
+    "res_op_pct": 170
+  },
+  {
+    "abertura": "25/11/2026 10:00:07",
+    "fechamento": "25/11/2026 10:01:01",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 34,
+    "res_op_pct": 170
+  },
+  {
+    "abertura": "25/11/2026 10:15:00",
+    "fechamento": "25/11/2026 10:34:19",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 23,
+    "res_op_pct": 115
+  },
+  {
+    "abertura": "25/11/2026 11:50:00",
+    "fechamento": "25/11/2026 12:13:32",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -325,
+    "res_op_pct": -32.5
+  },
+  {
+    "abertura": "25/11/2026 12:31:30",
+    "fechamento": "25/11/2026 12:41:27",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 3.4,
+    "res_op_pct": 340
+  },
+  {
+    "abertura": "25/11/2026 12:45:23",
+    "fechamento": "25/11/2026 13:06:26",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 16,
+    "res_op_pct": 80
+  },
+  {
+    "abertura": "25/11/2026 12:54:33",
+    "fechamento": "25/11/2026 13:46:22",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 37,
+    "res_op_pct": 185
+  },
+  {
+    "abertura": "25/11/2026 13:05:29",
+    "fechamento": "25/11/2026 13:06:00",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "25/11/2026 13:19:14",
+    "fechamento": "25/11/2026 13:56:11",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 320,
+    "res_op_pct": 32
+  },
+  {
+    "abertura": "25/11/2026 14:00:06",
+    "fechamento": "25/11/2026 15:16:13",
+    "ativo": "WIN_38",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 159,
+    "res_op_pct": 795
+  },
+  {
+    "abertura": "25/11/2026 14:37:25",
+    "fechamento": "25/11/2026 15:37:59",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 107,
+    "res_op_pct": 535
+  },
+  {
+    "abertura": "25/11/2026 16:00:54",
+    "fechamento": "25/11/2026 16:05:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 25,
+    "res_op_pct": 2.5
+  },
+  {
+    "abertura": "25/11/2026 16:26:24",
+    "fechamento": "25/11/2026 16:50:59",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 20,
+    "res_op_pct": 2
+  },
+  {
+    "abertura": "25/11/2026 16:58:24",
+    "fechamento": "25/11/2026 17:13:35",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 55,
+    "res_op_pct": 5.5
+  },
+  {
+    "abertura": "26/11/2026 00:00:00",
+    "fechamento": "26/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": 360,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "26/11/2026 09:15:21",
+    "fechamento": "26/11/2026 10:18:10",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 589,
+    "res_op_pct": 2945
+  },
+  {
+    "abertura": "26/11/2026 10:33:01",
+    "fechamento": "26/11/2026 10:56:38",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 155,
+    "res_op_pct": 775
+  },
+  {
+    "abertura": "26/11/2026 12:35:07",
+    "fechamento": "26/11/2026 13:21:45",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -4,
+    "res_op_pct": -400
+  },
+  {
+    "abertura": "26/11/2026 12:49:35",
+    "fechamento": "26/11/2026 12:57:30",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "26/11/2026 15:40:28",
+    "fechamento": "26/11/2026 16:18:51",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "26/11/2026 16:21:59",
+    "fechamento": "26/11/2026 16:35:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 4
+  },
+  {
+    "abertura": "26/11/2026 16:49:15",
+    "fechamento": "26/11/2026 17:05:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 50,
+    "res_op_pct": 5
+  },
+  {
+    "abertura": "27/11/2026 00:00:00",
+    "fechamento": "27/11/2026 00:00:00",
+    "ativo": "WIN_85",
+    "lado": "",
+    "qtd": 1,
+    "res_op": -133,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "27/11/2026 09:37:01",
+    "fechamento": "27/11/2026 09:44:08",
+    "ativo": "WIN_07",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -41,
+    "res_op_pct": -205
+  },
+  {
+    "abertura": "27/11/2026 10:50:00",
+    "fechamento": "27/11/2026 10:51:58",
+    "ativo": "WIN_16",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "27/11/2026 11:36:41",
+    "fechamento": "27/11/2026 17:35:00",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 59.4,
+    "res_op_pct": 5940
+  },
+  {
+    "abertura": "27/11/2026 11:50:00",
+    "fechamento": "27/11/2026 11:55:00",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 105,
+    "res_op_pct": 10.5
+  },
+  {
+    "abertura": "27/11/2026 12:00:00",
+    "fechamento": "27/11/2026 12:52:28",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -305,
+    "res_op_pct": -30.5
+  },
+  {
+    "abertura": "27/11/2026 12:11:30",
+    "fechamento": "27/11/2026 12:16:09",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "27/11/2026 12:15:58",
+    "fechamento": "27/11/2026 12:27:04",
+    "ativo": "WIN_38",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -113,
+    "res_op_pct": -565
+  },
+  {
+    "abertura": "27/11/2026 12:20:23",
+    "fechamento": "27/11/2026 16:42:02",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 390,
+    "res_op_pct": 39
+  },
+  {
+    "abertura": "27/11/2026 13:36:10",
+    "fechamento": "27/11/2026 17:10:09",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 8,
+    "res_op_pct": 40
+  },
+  {
+    "abertura": "27/11/2026 13:54:12",
+    "fechamento": "27/11/2026 13:56:11",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -11.4,
+    "res_op_pct": -1140
+  },
+  {
+    "abertura": "30/11/2026 09:26:00",
+    "fechamento": "30/11/2026 10:07:10",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 36,
+    "res_op_pct": 180
+  },
+  {
+    "abertura": "30/11/2026 12:00:50",
+    "fechamento": "30/11/2026 13:29:29",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -405,
+    "res_op_pct": -40.5
+  },
+  {
+    "abertura": "30/11/2026 12:53:24",
+    "fechamento": "30/11/2026 13:06:22",
+    "ativo": "WIN_41",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -73,
+    "res_op_pct": -365
+  },
+  {
+    "abertura": "30/11/2026 13:06:10",
+    "fechamento": "30/11/2026 14:30:15",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -121,
+    "res_op_pct": -605
+  },
+  {
+    "abertura": "30/11/2026 13:07:37",
+    "fechamento": "30/11/2026 13:44:13",
+    "ativo": "BIT_55",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -14.8,
+    "res_op_pct": -1480
+  },
+  {
+    "abertura": "30/11/2026 15:05:02",
+    "fechamento": "30/11/2026 17:35:01",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 41.4,
+    "res_op_pct": 4140
+  },
+  {
+    "abertura": "30/11/2026 15:38:13",
+    "fechamento": "30/11/2026 15:38:13",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "30/11/2026 15:50:30",
+    "fechamento": "30/11/2026 16:10:04",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 10,
+    "res_op_pct": 1
+  },
+  {
+    "abertura": "30/11/2026 16:16:49",
+    "fechamento": "30/11/2026 16:38:15",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 25,
+    "res_op_pct": 2.5
+  },
+  {
+    "abertura": "30/11/2026 16:40:36",
+    "fechamento": "30/11/2026 16:50:01",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 30,
+    "res_op_pct": 3
+  },
+  {
+    "abertura": "30/11/2026 16:45:36",
+    "fechamento": "30/11/2026 17:23:33",
+    "ativo": "WIN_17",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 75,
+    "res_op_pct": 375
+  },
+  {
+    "abertura": "01/12/2026 09:54:16",
+    "fechamento": "01/12/2026 09:55:44",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 27,
+    "res_op_pct": 135
+  },
+  {
+    "abertura": "01/12/2026 09:54:16",
+    "fechamento": "01/12/2026 09:55:44",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 27,
+    "res_op_pct": 135
+  },
+  {
+    "abertura": "01/12/2026 09:57:10",
+    "fechamento": "01/12/2026 10:00:17",
+    "ativo": "WIN_36",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -100,
+    "res_op_pct": -500
+  },
+  {
+    "abertura": "01/12/2026 10:17:56",
+    "fechamento": "01/12/2026 10:23:11",
+    "ativo": "WIN_07",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -77,
+    "res_op_pct": -385
+  },
+  {
+    "abertura": "01/12/2026 11:18:07",
+    "fechamento": "01/12/2026 11:38:26",
+    "ativo": "WIN_83",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "01/12/2026 12:02:55",
+    "fechamento": "01/12/2026 12:39:59",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 5,
+    "res_op_pct": 0.5
+  },
+  {
+    "abertura": "01/12/2026 12:43:04",
+    "fechamento": "01/12/2026 12:57:44",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -25,
+    "res_op_pct": -2.5
+  },
+  {
+    "abertura": "01/12/2026 12:46:35",
+    "fechamento": "01/12/2026 13:40:28",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 4,
+    "res_op_pct": 20
+  },
+  {
+    "abertura": "01/12/2026 13:00:06",
+    "fechamento": "01/12/2026 14:25:53",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -40,
+    "res_op_pct": -4
+  },
+  {
+    "abertura": "01/12/2026 13:16:14",
+    "fechamento": "01/12/2026 13:43:18",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "01/12/2026 15:49:21",
+    "fechamento": "01/12/2026 15:57:46",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 70,
+    "res_op_pct": 7
+  },
+  {
+    "abertura": "01/12/2026 16:36:03",
+    "fechamento": "01/12/2026 16:36:32",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 25,
+    "res_op_pct": 2.5
+  },
+  {
+    "abertura": "01/12/2026 16:42:51",
+    "fechamento": "01/12/2026 16:56:11",
+    "ativo": "WDO_08_GT5",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 25,
+    "res_op_pct": 2.5
+  },
+  {
+    "abertura": "02/12/2026 10:42:00",
+    "fechamento": "02/12/2026 10:51:51",
+    "ativo": "WIN_83",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -117,
+    "res_op_pct": -585
+  },
+  {
+    "abertura": "02/12/2026 13:12:47",
+    "fechamento": "02/12/2026 13:42:02",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "02/12/2026 14:10:26",
+    "fechamento": "02/12/2026 16:11:52",
+    "ativo": "BIT_55",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "02/12/2026 16:38:20",
+    "fechamento": "02/12/2026 17:15:01",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -45,
+    "res_op_pct": -4.5
+  },
+  {
+    "abertura": "02/12/2026 16:55:00",
+    "fechamento": "02/12/2026 17:00:00",
+    "ativo": "WDO_05",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "03/12/2026 11:40:00",
+    "fechamento": "03/12/2026 11:40:47",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "03/12/2026 11:48:08",
+    "fechamento": "03/12/2026 12:18:00",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 194,
+    "res_op_pct": 970
+  },
+  {
+    "abertura": "03/12/2026 13:03:30",
+    "fechamento": "03/12/2026 14:00:34",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -3,
+    "res_op_pct": -15
+  },
+  {
+    "abertura": "03/12/2026 15:50:22",
+    "fechamento": "03/12/2026 16:10:00",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 35,
+    "res_op_pct": 3.5
+  },
+  {
+    "abertura": "03/12/2026 15:56:49",
+    "fechamento": "03/12/2026 16:18:00",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -16,
+    "res_op_pct": -80
+  },
+  {
+    "abertura": "03/12/2026 16:15:00",
+    "fechamento": "03/12/2026 16:42:23",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 40,
+    "res_op_pct": 200
+  },
+  {
+    "abertura": "04/12/2026 10:30:51",
+    "fechamento": "04/12/2026 10:30:55",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -54,
+    "res_op_pct": -270
+  },
+  {
+    "abertura": "04/12/2026 10:40:00",
+    "fechamento": "04/12/2026 10:46:53",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 38,
+    "res_op_pct": 190
+  },
+  {
+    "abertura": "04/12/2026 12:01:26",
+    "fechamento": "04/12/2026 13:43:05",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -130,
+    "res_op_pct": -13
+  },
+  {
+    "abertura": "04/12/2026 13:23:30",
+    "fechamento": "04/12/2026 13:36:41",
+    "ativo": "WIN_10",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "04/12/2026 16:00:00",
+    "fechamento": "04/12/2026 16:58:23",
+    "ativo": "WIN_17",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 69,
+    "res_op_pct": 345
+  },
+  {
+    "abertura": "07/12/2026 09:10:00",
+    "fechamento": "07/12/2026 09:15:00",
+    "ativo": "WDO_05",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -60,
+    "res_op_pct": -6
+  },
+  {
+    "abertura": "07/12/2026 09:27:29",
+    "fechamento": "07/12/2026 09:54:28",
+    "ativo": "WIN_25",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -35,
+    "res_op_pct": -175
+  },
+  {
+    "abertura": "07/12/2026 09:27:29",
+    "fechamento": "07/12/2026 09:54:28",
+    "ativo": "WIN_36",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -35,
+    "res_op_pct": -175
+  },
+  {
+    "abertura": "07/12/2026 09:45:00",
+    "fechamento": "07/12/2026 09:50:07",
+    "ativo": "WIN_16",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 16,
+    "res_op_pct": 80
+  },
+  {
+    "abertura": "07/12/2026 10:07:06",
+    "fechamento": "07/12/2026 10:30:44",
+    "ativo": "WIN_07",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 6,
+    "res_op_pct": 30
+  },
+  {
+    "abertura": "07/12/2026 10:50:43",
+    "fechamento": "07/12/2026 11:27:16",
+    "ativo": "BIT_56",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 49.2,
+    "res_op_pct": 4920
+  },
+  {
+    "abertura": "07/12/2026 11:28:02",
+    "fechamento": "07/12/2026 11:45:26",
+    "ativo": "WIN_83",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -89,
+    "res_op_pct": -445
+  },
+  {
+    "abertura": "07/12/2026 12:17:06",
+    "fechamento": "07/12/2026 12:55:00",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "07/12/2026 14:06:24",
+    "fechamento": "07/12/2026 14:21:45",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -8,
+    "res_op_pct": -40
+  },
+  {
+    "abertura": "07/12/2026 14:21:41",
+    "fechamento": "07/12/2026 14:21:41",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 2,
+    "res_op_pct": 10
+  },
+  {
+    "abertura": "07/12/2026 15:55:13",
+    "fechamento": "07/12/2026 16:14:51",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -250,
+    "res_op_pct": -25
+  },
+  {
+    "abertura": "07/12/2026 16:35:17",
+    "fechamento": "07/12/2026 17:30:00",
+    "ativo": "WIN_17",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": -29,
+    "res_op_pct": -145
+  },
+  {
+    "abertura": "08/12/2026 09:12:01",
+    "fechamento": "08/12/2026 10:10:45",
+    "ativo": "WIN_83",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 85,
+    "res_op_pct": 425
+  },
+  {
+    "abertura": "08/12/2026 11:21:14",
+    "fechamento": "08/12/2026 11:30:30",
+    "ativo": "BIT_56",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 1.4,
+    "res_op_pct": 140
+  },
+  {
+    "abertura": "08/12/2026 12:05:44",
+    "fechamento": "08/12/2026 12:06:00",
+    "ativo": "WDO_34",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 0,
+    "res_op_pct": 0
+  },
+  {
+    "abertura": "08/12/2026 12:46:38",
+    "fechamento": "08/12/2026 12:53:54",
+    "ativo": "WDO_34",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": -5,
+    "res_op_pct": -0.5
+  },
+  {
+    "abertura": "08/12/2026 13:02:14",
+    "fechamento": "08/12/2026 13:06:00",
+    "ativo": "WIN_10",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 3,
+    "res_op_pct": 15
+  },
+  {
+    "abertura": "08/12/2026 14:24:21",
+    "fechamento": "08/12/2026 14:36:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 19,
+    "res_op_pct": 95
+  },
+  {
+    "abertura": "08/12/2026 17:02:25",
+    "fechamento": "08/12/2026 17:08:38",
+    "ativo": "WDO_08_GT5",
+    "lado": "V",
+    "qtd": 1,
+    "res_op": 65,
+    "res_op_pct": 6.5
+  },
+  {
+    "abertura": "09/12/2026 09:47:49",
+    "fechamento": "09/12/2026 09:48:00",
+    "ativo": "WIN_25",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 13,
+    "res_op_pct": 65
+  },
+  {
+    "abertura": "09/12/2026 09:47:49",
+    "fechamento": "09/12/2026 09:48:00",
+    "ativo": "WIN_36",
+    "lado": "C",
+    "qtd": 1,
+    "res_op": 13,
+    "res_op_pct": 65
   }
 ]
